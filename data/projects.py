@@ -31,7 +31,7 @@ projects = [
         text="Мод для Progress Knight Quest",
         description="Продолжение Progress Knight Quest с новым интерфейсом, темпом и балансом",
         url="https://justoneanotherprogger.github.io/progress_knight_project/",
-        image="/static/img/PKQ-mod.jpg",
+        image="/static/img/pkq-mod.jpg",
         repo="https://github.com/justoneanotherprogger/progress_knight_project",
     ),
     Project(
@@ -51,6 +51,17 @@ projects = [
         url="https://justoneanotherprogger.github.io/bug-survivors/",
         image="/static/img/bug-survivors.jpg",
         repo="https://github.com/justoneanotherprogger/bug-survivors",
+    ),
+    Project(
+        name="ELEMENTA",
+        text="Bullet-heaven рогалик",
+        description=(
+            "Браузерный bullet-heaven: тысячи врагов, авто-стрельба, а билд строится "
+            "на реакциях стихий — выживи 30 минут и собери свою комбинацию"
+        ),
+        url="https://justoneanotherprogger.github.io/elementa/",
+        image="/static/img/elementa.jpg",
+        repo="https://github.com/justoneanotherprogger/elementa",
     ),
 ]
 
