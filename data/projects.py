@@ -31,7 +31,7 @@ projects = [
         text="Мод для Progress Knight Quest",
         description="Продолжение Progress Knight Quest с новым интерфейсом, темпом и балансом",
         url="https://justoneanotherprogger.github.io/progress_knight_project/",
-        image="/static/img/PKQ-mod.jpg",
+        image="/static/img/pkq-mod.jpg",
         repo="https://github.com/justoneanotherprogger/progress_knight_project",
     ),
     Project(
