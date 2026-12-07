@@ -52,6 +52,17 @@ projects = [
         image="/static/img/bug-survivors.jpg",
         repo="https://github.com/justoneanotherprogger/bug-survivors",
     ),
+    Project(
+        name="ELEMENTA",
+        text="Bullet-heaven рогалик",
+        description=(
+            "Браузерный bullet-heaven: тысячи врагов, авто-стрельба, а билд строится "
+            "на реакциях стихий — выживи 30 минут и собери свою комбинацию"
+        ),
+        url="https://justoneanotherprogger.github.io/elementa/",
+        image="/static/img/elementa.jpg",
+        repo="https://github.com/justoneanotherprogger/elementa",
+    ),
 ]
 
 socials = [
